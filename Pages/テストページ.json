@@ -1,0 +1,212 @@
+{
+  "Rows": {
+    "Count": 45
+  },
+  "Cols": {
+    "Count": 60
+  },
+  "AttachInfos": {
+    "1,1": {
+      "ListViewInfo": {
+        "Name": "リストビュー1",
+        "TableName": "tknow",
+        "RowIndex": 1,
+        "ColumnIndex": 1,
+        "RowCount": 40,
+        "ColumnCount": 58,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_Medium2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "2,1": {
+      "NameUsedInJavaScript": "HASSEI_KUBUN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "HASSEI_KUBUN",
+        "GUID": "dd5274de-ff9e-4d72-92bd-5bf504e326f9"
+      }
+    },
+    "2,5": {
+      "NameUsedInJavaScript": "NYURYOKU_KUBUN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "NYURYOKU_KUBUN",
+        "GUID": "84914ecb-e6db-48bf-bbb4-cecc31d92e75"
+      }
+    },
+    "2,9": {
+      "NameUsedInJavaScript": "JOHO_KUBUN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "JOHO_KUBUN",
+        "GUID": "33a2e822-b8f9-4ece-83a8-16b61158c829"
+      }
+    },
+    "2,13": {
+      "NameUsedInJavaScript": "W_NBR",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "W_NBR",
+        "GUID": "6c930a85-cf60-4b12-a8fa-8b23baf48b07"
+      }
+    },
+    "2,17": {
+      "NameUsedInJavaScript": "W_NBR_HAKKOBI",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "W_NBR_HAKKOBI",
+        "GUID": "36f3f7b7-1030-4ac0-a6b7-a4200c5389a3"
+      }
+    },
+    "2,21": {
+      "NameUsedInJavaScript": "SEAQ_NBR",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "SEAQ_NBR",
+        "GUID": "48d5c055-9e6a-4ebd-a3bb-c8bedd48444c"
+      }
+    },
+    "2,25": {
+      "NameUsedInJavaScript": "SHORIGETUDO",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "SHORIGETUDO",
+        "GUID": "70eca738-a701-425a-b0b0-e0185d231e64"
+      }
+    },
+    "2,29": {
+      "NameUsedInJavaScript": "HANSHA_TOKUYAKUTEN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "HANSHA_TOKUYAKUTEN",
+        "GUID": "b465a6ae-3604-4bd7-9ddb-3041bde5689a"
+      }
+    },
+    "2,33": {
+      "NameUsedInJavaScript": "KOTEI",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "KOTEI",
+        "GUID": "f35b67a9-bd31-4390-a80d-591f5bedc88a"
+      }
+    },
+    "2,37": {
+      "NameUsedInJavaScript": "TYUSHUTUSHA",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "TYUSHUTUSHA",
+        "GUID": "26268206-b153-4805-9661-3e868d0dcfb7"
+      }
+    },
+    "2,41": {
+      "NameUsedInJavaScript": "SEIBAN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "SEIBAN",
+        "GUID": "413c7aa7-17ff-4042-a366-d5842a315d87"
+      }
+    },
+    "2,45": {
+      "NameUsedInJavaScript": "KO_KOBAN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "KO_KOBAN",
+        "GUID": "db6498bc-7c1b-46ea-992e-bc8c5064ffb7"
+      }
+    },
+    "2,49": {
+      "NameUsedInJavaScript": "HINBAN",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "HINBAN",
+        "GUID": "3ce24185-5f79-4c61-b50c-67da9025383d"
+      }
+    },
+    "2,53": {
+      "NameUsedInJavaScript": "SEIZOBI",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "SEIZOBI",
+        "GUID": "3d221504-4327-4ef4-8b73-f71f0eb0fc8d"
+      }
+    },
+    "2,57": {
+      "NameUsedInJavaScript": "NONYUBI",
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "NONYUBI",
+        "GUID": "733d33ce-649a-4bbd-98ce-7c982d3ac7b0"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Types": {
+      "Strs": [
+        "Body"
+      ]
+    },
+    "SheetStyle": {
+      "FontFamily": 0
+    }
+  },
+  "Spans": [
+    "3,1,38,58",
+    "1,1,1,4",
+    "2,1,1,4",
+    "1,5,1,4",
+    "2,5,1,4",
+    "1,9,1,4",
+    "2,9,1,4",
+    "1,13,1,4",
+    "2,13,1,4",
+    "1,17,1,4",
+    "2,17,1,4",
+    "1,21,1,4",
+    "2,21,1,4",
+    "1,25,1,4",
+    "2,25,1,4",
+    "1,29,1,4",
+    "2,29,1,4",
+    "1,33,1,4",
+    "2,33,1,4",
+    "1,37,1,4",
+    "2,37,1,4",
+    "1,41,1,4",
+    "2,41,1,4",
+    "1,45,1,4",
+    "2,45,1,4",
+    "1,49,1,4",
+    "2,49,1,4",
+    "1,53,1,4",
+    "2,53,1,4",
+    "1,57,1,2",
+    "2,57,1,2"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": []
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//keocKyopgo7kXdOkhhGZKyg1oLFosW4D6CJIAu9ItV/Ua95CxvwXBMzUCKjogiBuV/nMXEA8WI9UOddtfy0cQQmuCAb/PKcLLFdyP3AcpUqwoLp284G9Fo0Sp/s3jrRpoVnek8/xIg4AIIFlXKXxZnszjlUZkRSu1AmJJpWUoEORNsO8iHX/GnHEGVmCCZWfJAg3zO9sxG++n6VRDS2nQCdObM/7U8r0C5EReBt/AczN0Jl4UPXLjAeMM1mslCIERJU/+e+EpsahlWvvL7nxRvy1CLbwG2m4xgSwZ3Jx7BGA9fhu81IAlwxzWg/cBpQoYeiGBRKp3DD+3vfiE69IM7+R+Is7ts5QDjxa4I3GkEVvybk8nxunam+4dHQ92K6+rUbaazKTSq56vxivNA3n/557As/AZAjTidzfgq+RoqlARZKRqHdOi10BKVVM996LQ9GPObX0MIyZNfqAVyATCjgAdjeNNSRynwQB4xKkrVwmuzzfEtAPWiQY/V1jkPbU16sr9sPs7AgBPrcuhENYA0lUl1nFzzYBEyk/aqwIHR8NeGIM+oXTyNeua40rpGhz4kDplgrsGA0/YTl0VJvoaiumCK8xS5i0x+YWjU3xrf3QNbuF9Due32KoKObiUxo7Q/VZ21XVrNYRZYw6GzQNso7IxM879HyJ4/ax5GBLS7isVm9AvlkwpIdoRzg887O1iSscl8UQUJB4ebspJ9x+at0kGWiENfNvQ34NcmYd4KzhA2eqv5n1Ged1KKmBUjkkjwyVeu8/58PNXonlL+w6K9NZsFVqj6dt1YFcFU0jVJxuUflXDnDv0UWe9BOqb57VsVCUZaBFFAsmXl0rdY4FBZvLVpqX1NN1luoPic47szTo3p3i7SidH86G2pKR2KF5rS96ljOEXLmw7w6eo1JJoA==|920
